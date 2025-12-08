@@ -1,0 +1,12 @@
+Login user 
+Hak Akses 	: Administrator
+Username 	: admin
+Password 	: 123
+
+Hak Akses 	: Karyawan
+Username 	: karyawan
+Password 	: 123
+
+Hak Akses 	: Manager
+Username 	: manager
+Password 	: 123
